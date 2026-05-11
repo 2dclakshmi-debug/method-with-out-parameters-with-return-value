@@ -14,6 +14,13 @@ namespace method_with_out_parameters_with_return_value
             int c = a + b;
             return c;
         }
+        public string display()
+        {
+            string firstName = "Hari", lastName = "Teja";
+            string Fullname=firstName + lastName;
+            return Fullname;
+
+        }
     }
     internal class Program
     {
@@ -22,6 +29,9 @@ namespace method_with_out_parameters_with_return_value
             MyClass myClass = new MyClass();
             int result=myClass.Sum();
             Console.WriteLine("The return result is :"+result);
+
+            string result1 = myClass.display();
+            Console.WriteLine("The return result :" + result1);
 
         }
     }
